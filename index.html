@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111827" />
+    <title>Rekam Medis AI - Asisten Cerdas Rekam Medis dan Informasi Kesehatan</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar" id="sidebar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <span>Rekam Medis AI</span>
+        </div>
+
+        <button class="new-chat" id="newChat" type="button">
+          <span class="plus">+</span>
+          <span>Percakapan baru</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+
+        <nav class="history" aria-label="Riwayat percakapan">
+          <p class="history-label">Hari ini</p>
+          <button class="history-item active" type="button" data-default>
+            <span class="history-icon">•••</span>
+            <span class="history-title">Percakapan baru</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-footer">
+          <div class="status" id="status">
+            <span class="status-dot"></span>
+            <span>Memeriksa koneksi...</span>
+          </div>
+          <button class="profile" type="button" aria-label="Profil pengguna">
+            <span class="avatar">A</span>
+            <span class="profile-name">Pengguna</span>
+            <span class="dots">•••</span>
+          </button>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <button class="menu-button" id="menuButton" type="button" aria-label="Buka menu">☰</button>
+          <div class="model-name">
+            <span>Rekam Medis AI</span>
+            <span class="model-badge">Assistant</span>
+          </div>
+        </header>
+
+        <section class="chat" id="chat" aria-live="polite">
+          <div class="welcome" id="welcome">
+            <div class="welcome-mark" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <h1>Ada yang bisa saya bantu?</h1>
+            <p>Ajukan pertanyaan atau pilih contoh berikut.</p>
+
+            <div class="suggestions">
+              <button type="button" data-prompt="Buatkan rencana belajar JavaScript untuk pemula selama 30 hari">
+                <span class="suggestion-icon">⌁</span>
+                <strong>Buat rencana belajar</strong>
+                <small>Susun jadwal 30 hari untuk pemula</small>
+              </button>
+              <button type="button" data-prompt="Jelaskan perbedaan frontend dan backend dengan contoh sederhana">
+                <span class="suggestion-icon">✦</span>
+                <strong>Jelaskan konsep</strong>
+                <small>Ringkas dan mudah dipahami</small>
+              </button>
+              <button type="button" data-prompt="Berikan 5 ide aplikasi AI yang berguna untuk UMKM">
+                <span class="suggestion-icon">◎</span>
+                <strong>Cari ide aplikasi</strong>
+                <small>Solusi AI untuk UMKM</small>
+              </button>
+              <button type="button" data-prompt="Bantu saya menulis deskripsi produk kopi lokal yang menarik">
+                <span class="suggestion-icon">A</span>
+                <strong>Tulis konten</strong>
+                <small>Deskripsi produk yang menarik</small>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <div class="composer-wrap">
+          <form class="composer" id="composer">
+            <textarea id="message" rows="1" maxlength="4000"
+              placeholder="Tanyakan apa saja..." aria-label="Pesan"></textarea>
+            <button class="send-button" id="sendButton" type="submit" aria-label="Kirim pesan">
+              <span>↑</span>
+            </button>
+          </form>
+          <p class="disclaimer">Rekam Medis AI dapat membuat kesalahan. Periksa informasi penting.</p>
+        </div>
+      </main>
+    </div>
+    <div class="overlay" id="overlay"></div>
+    <script src="/app.js"></script>
+  </body>
+</html>
